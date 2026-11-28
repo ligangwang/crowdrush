@@ -495,6 +495,9 @@
   font-size: 0.75rem;
   opacity: 0.8;
 }
+.crowd-shop-values {
+  white-space: nowrap;
+}
 .crowd-shop-effect b {
   font-weight: 400;
   opacity: 0.7;

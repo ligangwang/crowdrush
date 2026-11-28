@@ -1546,19 +1546,15 @@ export function CrowdGame() {
                         </span>
                         <span className="crowd-shop-effect">
                           {label}{" "}
-                          {next ? (
-                            <>
-                              {perks[kind] > 0 && (
-                                <>
-                                  {value(perks[kind])}
-                                  <b aria-hidden> → </b>
-                                </>
-                              )}
-                              <em>{value(next.tier)}</em>
-                            </>
-                          ) : (
-                            <em>{value(perks[kind])}</em>
-                          )}
+                          <bdi dir="ltr" className="crowd-shop-values">
+                            {next && perks[kind] > 0 && (
+                              <>
+                                {value(perks[kind])}
+                                <b aria-hidden> → </b>
+                              </>
+                            )}
+                            <em>{value(next?.tier ?? perks[kind])}</em>
+                          </bdi>
                         </span>
                       </span>
                       {locked ? (
