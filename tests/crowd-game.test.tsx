@@ -280,7 +280,7 @@ test("a signed-out player's result shows dingn's sign-in box, not a prompt of th
   mocks.fall = true;
   await screen.findByText("Squad wiped out", {}, { timeout: 3000 });
   expect(document.body.textContent).not.toMatch(/sign in/i);
-  expect(calls.showSignIn).toHaveBeenCalledTimes(1);
+  await waitFor(() => expect(calls.showSignIn).toHaveBeenCalledTimes(1));
   expect(calls.showSignIn).toHaveBeenCalledWith(["rewards"]);
   expect(calls.hideSignIn).not.toHaveBeenCalled();
   // The box goes when the result closes.
