@@ -69,6 +69,38 @@ test("each language gets its own text, patterns included", () => {
       "友だちは1,234ポイントでした。超えられるかな？",
     ],
     ko: ["시작", "레벨 7", "친구가 1,234점을 냈어요. 이길 수 있나요?"],
+    "zh-TW": ["開始", "第 7 關", "朋友拿了 1,234 分，你能超過嗎？"],
+    th: ["เริ่ม", "ด่าน 7", "เพื่อนทำได้ 1,234 คะแนน คุณทำได้มากกว่าไหม?"],
+    ms: [
+      "Mula",
+      "Tahap 7",
+      "Rakan anda mendapat 1,234 mata. Bolehkah anda mengatasinya?",
+    ],
+    fil: [
+      "Simulan",
+      "Level 7",
+      "Naka-1,234 points ang kaibigan mo. Kaya mo bang lampasan?",
+    ],
+    hi: [
+      "शुरू करें",
+      "लेवल 7",
+      "एक दोस्त ने 1,234 पॉइंट बनाए। क्या आप उससे आगे निकल सकते हैं?",
+    ],
+    vi: [
+      "Bắt đầu",
+      "Màn 7",
+      "Một người bạn được 1,234 điểm. Bạn có vượt qua được không?",
+    ],
+    de: [
+      "Starten",
+      "Level 7",
+      "Ein Freund hat 1,234 Punkte geholt. Schaffst du mehr?",
+    ],
+    fr: [
+      "Jouer",
+      "Niveau 7",
+      "Un ami a fait 1,234 points. Peux-tu faire mieux\u00a0?",
+    ],
   };
   for (const [lang, [start, level, friend]] of Object.entries(cases)) {
     assert.equal(translate("Start", lang), start, lang);
@@ -88,7 +120,7 @@ test("each language gets its own text, patterns included", () => {
 });
 
 test("English, unknown languages and missing text stay English, never Chinese", () => {
-  for (const locale of ["en", "fr", "de", "zh", "constructor", "toString"]) {
+  for (const locale of ["en", "it", "nl", "zh", "constructor", "toString"]) {
     assert.equal(translate("Start", locale), "Start", locale);
     assert.equal(translate("Level 3", locale), "Level 3", locale);
     assert.equal(translate("POWER", locale), "POWER", locale);
@@ -97,7 +129,7 @@ test("English, unknown languages and missing text stay English, never Chinese", 
     assert.equal(translate("Not a game string", lang), "Not a game string");
   // no pack but Chinese's hands out Chinese text
   for (const [lang, pack] of Object.entries(packs)) {
-    if (lang === "zh-CN") continue;
+    if (lang === "zh-CN" || lang === "zh-TW") continue;
     for (const key of Object.keys(pack)) {
       const text = translate(key, lang);
       assert.notEqual(text, zh[key], `${lang}: ${key}`);
@@ -105,6 +137,22 @@ test("English, unknown languages and missing text stay English, never Chinese", 
       if (lang !== "ja") assert.ok(!hasHan(text), `${lang}: ${key}`);
     }
   }
+});
+
+test("Traditional Chinese is written in Traditional characters, not the Simplified pack", () => {
+  const tw = packs["zh-TW"];
+  // characters that only Simplified Chinese writes this way
+  const simplified =
+    /[关级载开设游戏币战这进获链复发败领声备击闭继续暂录让门队员伤龙兽军狱赢们时选择购买确认图标单线连称号见过还给对]/u;
+  let different = 0;
+  for (const key of Object.keys(tw)) {
+    const text = translate(key, "zh-TW");
+    assert.ok(hasHan(text), `zh-TW: ${key}`);
+    assert.ok(!simplified.test(text), `zh-TW: ${key} → ${text}`);
+    if (text !== zh[key]) different++;
+  }
+  // a few short words (火力, 射速, 兵力) are written the same in both
+  assert.ok(different > Object.keys(tw).length * 0.75, `${different}`);
 });
 
 test("every boss name is translated", () => {
