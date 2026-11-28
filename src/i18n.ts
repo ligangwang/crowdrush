@@ -9,6 +9,14 @@ import ja from "./locales/ja.json";
 import ko from "./locales/ko.json";
 import ptBR from "./locales/pt-BR.json";
 import zhCN from "./locales/zh-CN.json";
+import zhTW from "./locales/zh-TW.json";
+import th from "./locales/th.json";
+import ms from "./locales/ms.json";
+import fil from "./locales/fil.json";
+import hi from "./locales/hi.json";
+import vi from "./locales/vi.json";
+import de from "./locales/de.json";
+import fr from "./locales/fr.json";
 
 /** Every language pack, by dingn's language code. English has none. */
 export const packs: Record<string, Record<string, string>> = {
@@ -18,6 +26,14 @@ export const packs: Record<string, Record<string, string>> = {
   id,
   ja,
   ko,
+  "zh-TW": zhTW,
+  th,
+  ms,
+  fil,
+  hi,
+  vi,
+  de,
+  fr,
 };
 
 const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");

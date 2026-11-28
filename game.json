@@ -1,6 +1,6 @@
 {
   "id": "crowdrush",
-  "version": "1.16.0",
+  "version": "1.17.0",
   "title": {
     "en": "Crowd Rush",
     "zh": "人潮突击",
@@ -8,7 +8,15 @@
     "pt-BR": "Crowd Rush",
     "id": "Crowd Rush",
     "ja": "Crowd Rush",
-    "ko": "Crowd Rush"
+    "ko": "Crowd Rush",
+    "zh-TW": "人潮突擊",
+    "th": "Crowd Rush",
+    "ms": "Crowd Rush",
+    "fil": "Crowd Rush",
+    "hi": "Crowd Rush",
+    "vi": "Crowd Rush",
+    "de": "Crowd Rush",
+    "fr": "Crowd Rush"
   },
   "description": {
     "en": "A 3D crowd runner: grow your squad through number gates, blast crates and monsters, and take down the boss at the end of every level.",
@@ -17,9 +25,33 @@
     "pt-BR": "Um jogo de corrida com multidão em 3D: aumente seu esquadrão passando por portões de números, destrua caixas e monstros e derrote o chefão no fim de cada fase.",
     "id": "Game lari kerumunan 3D: perbesar pasukanmu lewat gerbang angka, hancurkan peti dan monster, lalu kalahkan bos di akhir setiap level.",
     "ja": "3Dの群衆ランゲーム：数字のゲートをくぐって部隊を増やし、木箱やモンスターを撃ち破って、各レベルの最後でボスを倒そう。",
-    "ko": "3D 군중 러너 게임: 숫자 게이트를 지나 부대를 키우고, 상자와 몬스터를 부수고, 레벨마다 마지막에 나오는 보스를 쓰러뜨려요."
+    "ko": "3D 군중 러너 게임: 숫자 게이트를 지나 부대를 키우고, 상자와 몬스터를 부수고, 레벨마다 마지막에 나오는 보스를 쓰러뜨려요.",
+    "zh-TW": "3D 人潮跑酷：穿過數字門壯大隊伍，擊碎箱子和怪物，在每關結尾打敗首領。",
+    "th": "เกมวิ่งพาฝูงชนแบบ 3D: ผ่านประตูตัวเลขเพื่อขยายกองกำลัง ยิงทำลายลังและมอนสเตอร์ แล้วล้มบอสท้ายทุกด่าน",
+    "ms": "Permainan lari beramai-ramai 3D: besarkan skuad anda melalui pintu nombor, hancurkan peti dan raksasa, dan tumpaskan bos di hujung setiap tahap.",
+    "fil": "Isang 3D crowd runner: palakihin ang squad mo sa mga number gate, wasakin ang mga crate at halimaw, at talunin ang boss sa dulo ng bawat level.",
+    "hi": "एक 3D क्राउड रनर गेम: नंबर वाले गेट से अपना दस्ता बढ़ाएँ, बक्सों और राक्षसों को उड़ाएँ, और हर लेवल के आखिर में बॉस को हराएँ।",
+    "vi": "Trò chơi chạy đám đông 3D: vượt qua các cổng số để tăng quân, phá thùng và quái vật, rồi hạ trùm ở cuối mỗi màn.",
+    "de": "Ein 3D-Crowd-Runner: Lass deinen Trupp durch Zahlentore wachsen, zerschieß Kisten und Monster und besiege am Ende jedes Levels den Boss.",
+    "fr": "Un runner de foule en 3D : agrandis ton escouade en passant les portes à chiffres, fais exploser caisses et monstres, et abats le boss à la fin de chaque niveau."
   },
-  "languages": ["en", "zh-CN", "es", "pt-BR", "id", "ja", "ko"],
+  "languages": [
+    "en",
+    "zh-CN",
+    "es",
+    "pt-BR",
+    "id",
+    "ja",
+    "ko",
+    "zh-TW",
+    "th",
+    "ms",
+    "fil",
+    "hi",
+    "vi",
+    "de",
+    "fr"
+  ],
   "entry": "index.html",
   "cover": "cover.jpg",
   "badges": [

@@ -524,6 +524,14 @@ test("every language dingn gives the game shows its own words", async () => {
     id: "Mulai",
     ja: "スタート",
     ko: "시작",
+    "zh-TW": "開始",
+    th: "เริ่ม",
+    ms: "Mula",
+    fil: "Simulan",
+    hi: "शुरू करें",
+    vi: "Bắt đầu",
+    de: "Starten",
+    fr: "Jouer",
   };
   for (const [locale, word] of Object.entries(start)) {
     fakeSdk(false, locale);
@@ -531,11 +539,13 @@ test("every language dingn gives the game shows its own words", async () => {
     expect(
       await screen.findByRole("button", { name: word }, { timeout: 5000 }),
     ).toBeTruthy();
-    expect(screen.getByRole("heading", { name: "Crowd Rush" })).toBeTruthy();
+    // only Chinese translates the title
+    const title = locale === "zh-TW" ? "人潮突擊" : "Crowd Rush";
+    expect(screen.getByRole("heading", { name: title })).toBeTruthy();
     cleanup();
   }
   // a language the game has no pack for gets English, not Chinese
-  fakeSdk(false, "fr");
+  fakeSdk(false, "it");
   await play();
   expect(
     await screen.findByRole("button", { name: "Start" }, { timeout: 5000 }),
