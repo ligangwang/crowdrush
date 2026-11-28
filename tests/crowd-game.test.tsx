@@ -158,6 +158,10 @@ beforeEach(() => {
   mocks.hold = null;
   mocks.fall = false;
   vi.spyOn(HTMLCanvasElement.prototype, "getContext").mockReturnValue(null);
+  vi.spyOn(window, "requestAnimationFrame").mockImplementation((callback) =>
+    window.setTimeout(() => callback(performance.now()), 16),
+  );
+  vi.spyOn(window, "cancelAnimationFrame").mockImplementation((id) => window.clearTimeout(id));
 });
 afterEach(() => {
   cleanup();
@@ -506,8 +510,16 @@ test("switching language mid-level re-renders in it and keeps the run going", as
   expect(mocks.relabels).toBeGreaterThan(relabels);
   expect(mocks.scene!.translate("POWER")).toBe("PODER");
   expect(mocks.scene!.translate("RATE+")).toBe("CADENCIA+");
+  for (const locale of ["ar", "ur-PK"]) {
+    await act(async () => switchLanguage(locale));
+    expect(document.documentElement.lang).toBe(locale);
+    expect(document.documentElement.dir).toBe("rtl");
+    expect((window as unknown as Crowd).__crowd.current).toBe(w);
+    expect(w.z).toBe(z);
+  }
   // and on to Korean, still the same run
   await act(async () => switchLanguage("ko"));
+  expect(document.documentElement.dir).toBe("ltr");
   expect(screen.getByRole("dialog", { name: "일시정지됨" })).toBeTruthy();
   expect(mocks.scene!.translate("POWER")).toBe("공격력");
   fireEvent.click(screen.getByRole("button", { name: "계속하기" }));
@@ -524,6 +536,8 @@ test("every language dingn gives the game shows its own words", async () => {
     id: "Mulai",
     ja: "スタート",
     ko: "시작",
+    ar: "ابدأ",
+    "ur-PK": "شروع کریں",
     "zh-TW": "開始",
     th: "เริ่ม",
     ms: "Mula",

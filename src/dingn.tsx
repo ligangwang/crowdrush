@@ -29,6 +29,7 @@ export function DingnProvider({
     setLocale(sdk.locale);
     return sdk.onLanguage?.((next) => {
       document.documentElement.lang = next;
+      document.documentElement.dir = next === "ar" || next === "ur-PK" ? "rtl" : "ltr";
       setLocale(next);
     });
   }, [sdk]);

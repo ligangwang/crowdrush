@@ -420,7 +420,7 @@
   width: min(300px, 100%);
   display: grid;
   gap: 8px;
-  text-align: left;
+  text-align: start;
 }
 .crowd-overlay .crowd-shop-title {
   margin: 0 0 2px;
@@ -669,7 +669,7 @@
   border: 1.5px solid #ff9f6b;
   background: #3a1f17f0;
   box-shadow: 0 8px 22px #0006;
-  text-align: left;
+  text-align: start;
   animation: crowd-poor-in 0.35s cubic-bezier(0.2, 1.4, 0.4, 1);
 }
 .crowd-shop-poor-icon {

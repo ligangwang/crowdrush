@@ -7,16 +7,18 @@ import es from "./locales/es.json";
 import id from "./locales/id.json";
 import ja from "./locales/ja.json";
 import ko from "./locales/ko.json";
+import ar from "./locales/ar.json";
+import de from "./locales/de.json";
+import fil from "./locales/fil.json";
+import fr from "./locales/fr.json";
+import hi from "./locales/hi.json";
+import ms from "./locales/ms.json";
+import th from "./locales/th.json";
+import urPK from "./locales/ur-PK.json";
+import vi from "./locales/vi.json";
+import zhTW from "./locales/zh-TW.json";
 import ptBR from "./locales/pt-BR.json";
 import zhCN from "./locales/zh-CN.json";
-import zhTW from "./locales/zh-TW.json";
-import th from "./locales/th.json";
-import ms from "./locales/ms.json";
-import fil from "./locales/fil.json";
-import hi from "./locales/hi.json";
-import vi from "./locales/vi.json";
-import de from "./locales/de.json";
-import fr from "./locales/fr.json";
 
 /** Every language pack, by dingn's language code. English has none. */
 export const packs: Record<string, Record<string, string>> = {
@@ -26,14 +28,16 @@ export const packs: Record<string, Record<string, string>> = {
   id,
   ja,
   ko,
-  "zh-TW": zhTW,
-  th,
-  ms,
-  fil,
-  hi,
-  vi,
+  ar,
   de,
+  fil,
   fr,
+  hi,
+  ms,
+  th,
+  "ur-PK": urPK,
+  vi,
+  "zh-TW": zhTW,
 };
 
 const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");

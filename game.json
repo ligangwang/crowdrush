@@ -9,14 +9,16 @@
     "id": "Crowd Rush",
     "ja": "Crowd Rush",
     "ko": "Crowd Rush",
-    "zh-TW": "人潮突擊",
-    "th": "Crowd Rush",
-    "ms": "Crowd Rush",
-    "fil": "Crowd Rush",
-    "hi": "Crowd Rush",
-    "vi": "Crowd Rush",
+    "ar": "Crowd Rush",
     "de": "Crowd Rush",
-    "fr": "Crowd Rush"
+    "fil": "Crowd Rush",
+    "fr": "Crowd Rush",
+    "hi": "Crowd Rush",
+    "ms": "Crowd Rush",
+    "th": "Crowd Rush",
+    "ur-PK": "Crowd Rush",
+    "vi": "Crowd Rush",
+    "zh-TW": "人潮突擊"
   },
   "description": {
     "en": "A 3D crowd runner: grow your squad through number gates, blast crates and monsters, and take down the boss at the end of every level.",
@@ -26,14 +28,16 @@
     "id": "Game lari kerumunan 3D: perbesar pasukanmu lewat gerbang angka, hancurkan peti dan monster, lalu kalahkan bos di akhir setiap level.",
     "ja": "3Dの群衆ランゲーム：数字のゲートをくぐって部隊を増やし、木箱やモンスターを撃ち破って、各レベルの最後でボスを倒そう。",
     "ko": "3D 군중 러너 게임: 숫자 게이트를 지나 부대를 키우고, 상자와 몬스터를 부수고, 레벨마다 마지막에 나오는 보스를 쓰러뜨려요.",
-    "zh-TW": "3D 人潮跑酷：穿過數字門壯大隊伍，擊碎箱子和怪物，在每關結尾打敗首領。",
-    "th": "เกมวิ่งพาฝูงชนแบบ 3D: ผ่านประตูตัวเลขเพื่อขยายกองกำลัง ยิงทำลายลังและมอนสเตอร์ แล้วล้มบอสท้ายทุกด่าน",
-    "ms": "Permainan lari beramai-ramai 3D: besarkan skuad anda melalui pintu nombor, hancurkan peti dan raksasa, dan tumpaskan bos di hujung setiap tahap.",
-    "fil": "Isang 3D crowd runner: palakihin ang squad mo sa mga number gate, wasakin ang mga crate at halimaw, at talunin ang boss sa dulo ng bawat level.",
-    "hi": "एक 3D क्राउड रनर गेम: नंबर वाले गेट से अपना दस्ता बढ़ाएँ, बक्सों और राक्षसों को उड़ाएँ, और हर लेवल के आखिर में बॉस को हराएँ।",
-    "vi": "Trò chơi chạy đám đông 3D: vượt qua các cổng số để tăng quân, phá thùng và quái vật, rồi hạ trùm ở cuối mỗi màn.",
-    "de": "Ein 3D-Crowd-Runner: Lass deinen Trupp durch Zahlentore wachsen, zerschieß Kisten und Monster und besiege am Ende jedes Levels den Boss.",
-    "fr": "Un runner de foule en 3D : agrandis ton escouade en passant les portes à chiffres, fais exploser caisses et monstres, et abats le boss à la fin de chaque niveau."
+    "ar": "لعبة ركض ثلاثية الأبعاد. كبّر فريقك بالمرور عبر البوابات المرقّمة، وفجّر الصناديق والوحوش، واهزم زعيم كل مستوى.",
+    "de": "Ein 3D-Runner: Verstärke dein Team an Zahlentoren, sprenge Kisten und Monster und besiege am Ende jedes Levels den Boss.",
+    "fil": "Isang 3D runner. Palakihin ang iyong grupo sa mga tarangkahang may numero, pasabugin ang mga kahon at halimaw, at talunin ang boss sa dulo ng bawat antas.",
+    "fr": "Un jeu de course en 3D. Agrandissez votre escouade en passant des portails numérotés, faites sauter caisses et monstres, puis battez le boss de chaque niveau.",
+    "hi": "एक 3D दौड़ वाला खेल। नंबर वाले दरवाज़ों से गुज़रकर अपनी टोली बढ़ाएँ, बक्सों और राक्षसों को उड़ाएँ और हर स्तर के आख़िर में बॉस को हराएँ।",
+    "ms": "Permainan larian 3D. Tambah ahli pasukan melalui pintu bernombor, letupkan peti dan raksasa, dan kalahkan bos di akhir setiap peringkat.",
+    "th": "เกมวิ่ง 3 มิติ เพิ่มจำนวนสมาชิกทีมผ่านประตูตัวเลข ยิงทำลายลังและมอนสเตอร์ แล้วปราบบอสท้ายด่าน",
+    "ur-PK": "ایک تھری ڈی دوڑ۔ نمبر والے دروازوں سے گزر کر اپنی ٹیم بڑھائیں، صندوقوں اور راکشسوں کو اڑائیں، اور ہر لیول کے آخر میں باس کو ہرائیں۔",
+    "vi": "Game chạy 3D. Tăng quân số qua các cổng số, bắn phá thùng và quái vật, rồi hạ trùm cuối mỗi màn.",
+    "zh-TW": "3D 跑酷遊戲。穿越數字閘門來壯大隊伍，擊破箱子、消滅怪物，並打倒每關最後的頭目。"
   },
   "languages": [
     "en",
@@ -43,14 +47,16 @@
     "id",
     "ja",
     "ko",
-    "zh-TW",
-    "th",
-    "ms",
-    "fil",
-    "hi",
-    "vi",
+    "ar",
     "de",
-    "fr"
+    "fil",
+    "fr",
+    "hi",
+    "ms",
+    "th",
+    "ur-PK",
+    "vi",
+    "zh-TW"
   ],
   "entry": "index.html",
   "cover": "cover.jpg",
@@ -61,7 +67,22 @@
       "icon": "boss",
       "title": {
         "en": "Beat your first boss",
-        "zh": "打败第一个首领"
+        "zh": "打败第一个首领",
+        "ar": "ضرب رئيسك الأول",
+        "de": "Bewundern Sie Ihren ersten Boss",
+        "fil": "Ang iyong first boss",
+        "fr": "Tu as fait ton premier patron",
+        "hi": "अपने पहले बॉस को मारो",
+        "ms": "Berikan kepada bos pertama anda",
+        "th": "บิด boss ของคุณครั้งแรก",
+        "ur-PK": "آپ کا پہلا مالک",
+        "vi": "Chúc bạn đánh bại boss đầu tiên",
+        "zh-TW": "打敗第一個首領",
+        "es": "¡Bate tu primer jefe!",
+        "pt-BR": "Bate seu primeiro chefe",
+        "id": "Berikan Bapak Anda yang Pertama",
+        "ja": "初のボスを打ち負かす",
+        "ko": "당신의 첫 번째 보스를  ⁇ 니다."
       }
     },
     {
@@ -70,7 +91,22 @@
       "icon": "stars",
       "title": {
         "en": "Clear a level with 3 stars",
-        "zh": "三星通关"
+        "zh": "三星通关",
+        "ar": "إضاءة مستوى مع 3 نجوم",
+        "de": "Klarer ein Level mit 3 Sternen",
+        "fil": "I-clear ang isang level sa 3 mga estrella",
+        "fr": "Un niveau clair avec 3 étoiles",
+        "hi": "3 सितारों के साथ एक स्तर स्पष्ट करें",
+        "ms": "Menjelaskan tahap dengan 3 bintang",
+        "th": "แสงระดับด้วย 3 ดาว",
+        "ur-PK": "3 ستاروں کے ساتھ ایک سطح کو صاف کریں",
+        "vi": "Tải một cấp độ với 3 sao",
+        "zh-TW": "三星通關",
+        "es": "Un nivel con 3 estrellas",
+        "pt-BR": "Limpar um nível com 3 estrelas",
+        "id": "Menjelaskan tingkat dengan 3 bintang",
+        "ja": "明るいレベルで3つ星",
+        "ko": "3성급으로 레벨을 밝히기"
       }
     },
     {
@@ -79,7 +115,22 @@
       "level": 5,
       "title": {
         "en": "Clear level 5",
-        "zh": "通过第 5 关"
+        "zh": "通过第 5 关",
+        "ar": "مستوى واضح 5",
+        "de": "Schaffe Level 5",
+        "fil": "I-clear ang level 5",
+        "fr": "Réussis le niveau 5",
+        "hi": "लेवल 5 पार करें",
+        "ms": "Tamatkan tahap 5",
+        "th": "ผ่านเลเวล 5",
+        "ur-PK": "واضح سطح 5",
+        "vi": "Qua cấp 5",
+        "zh-TW": "通過第 5 關",
+        "es": "Nivel claro 5",
+        "pt-BR": "Nível 5 claro",
+        "id": "Tingkat yang jelas 5",
+        "ja": "明確なレベル5",
+        "ko": "명확한 수준 5"
       }
     },
     {
@@ -88,7 +139,22 @@
       "level": 10,
       "title": {
         "en": "Clear level 10",
-        "zh": "通过第 10 关"
+        "zh": "通过第 10 关",
+        "ar": "مستوى واضح 10",
+        "de": "Schaffe Level 10",
+        "fil": "I-clear ang level 10",
+        "fr": "Réussis le niveau 10",
+        "hi": "लेवल 10 पार करें",
+        "ms": "Tamatkan tahap 10",
+        "th": "ผ่านเลเวล 10",
+        "ur-PK": "واضح سطح 10",
+        "vi": "Qua cấp 10",
+        "zh-TW": "通過第 10 關",
+        "es": "Nivel claro 10",
+        "pt-BR": "Nível claro 10",
+        "id": "Tingkat yang jelas 10",
+        "ja": "明確レベル10",
+        "ko": "명확한 수준 10"
       }
     },
     {
@@ -97,7 +163,22 @@
       "level": 15,
       "title": {
         "en": "Clear level 15",
-        "zh": "通过第 15 关"
+        "zh": "通过第 15 关",
+        "ar": "مستوى واضح 15",
+        "de": "Klarer Ebene 15",
+        "fil": "Mga level 15",
+        "fr": "Niveau clair 15",
+        "hi": "15 स्पष्ट स्तर",
+        "ms": "Tahap yang jelas 15",
+        "th": "ระดับที่ชัดเจน 15",
+        "ur-PK": "واضح سطح 15",
+        "vi": "Tính độ rõ ràng 15",
+        "zh-TW": "透過第 15 關",
+        "es": "Nivel claro 15",
+        "pt-BR": "Nível 15",
+        "id": "Tingkat yang jelas 15",
+        "ja": "明確なレベル15",
+        "ko": "명확한 수준 15"
       }
     },
     {
@@ -106,7 +187,22 @@
       "level": 20,
       "title": {
         "en": "Clear level 20",
-        "zh": "通过第 20 关"
+        "zh": "通过第 20 关",
+        "ar": "مستوى واضح 20",
+        "de": "Klarer Niveau 20",
+        "fil": "Ang level 20",
+        "fr": "Niveau clair 20",
+        "hi": "20 स्तर स्पष्ट",
+        "ms": "Tahap yang jelas 20",
+        "th": "ระดับที่ชัดเจน 20",
+        "ur-PK": "واضح سطح 20",
+        "vi": "Tính độ rõ ràng 20",
+        "zh-TW": "透過第 20 關",
+        "es": "Nivel claro 20",
+        "pt-BR": "Nível 20",
+        "id": "Tingkat yang jelas 20",
+        "ja": "明確なレベル20",
+        "ko": "명확한 수준 20"
       }
     },
     {
@@ -115,7 +211,22 @@
       "level": 25,
       "title": {
         "en": "Clear level 25",
-        "zh": "通过第 25 关"
+        "zh": "通过第 25 关",
+        "ar": "مستوى واضح 25",
+        "de": "Schaffe Level 25",
+        "fil": "I-clear ang level 25",
+        "fr": "Réussis le niveau 25",
+        "hi": "लेवल 25 पार करें",
+        "ms": "Tamatkan tahap 25",
+        "th": "ผ่านเลเวล 25",
+        "ur-PK": "واضح سطح 25",
+        "vi": "Qua cấp 25",
+        "zh-TW": "通過第 25 關",
+        "es": "Nivel claro 25",
+        "pt-BR": "Nível 25",
+        "id": "Tingkat yang jelas 25",
+        "ja": "明確なレベル 25",
+        "ko": "명확한 수준 25"
       }
     },
     {
@@ -124,7 +235,22 @@
       "level": 30,
       "title": {
         "en": "Clear level 30",
-        "zh": "通过第 30 关"
+        "zh": "通过第 30 关",
+        "ar": "مستوى واضح 30",
+        "de": "Klarer Niveau 30",
+        "fil": "Ang level 30",
+        "fr": "Niveau clair 30",
+        "hi": "30 के स्तर",
+        "ms": "Tahap yang jelas 30",
+        "th": "ระดับที่ชัดเจน 30",
+        "ur-PK": "واضح سطح 30",
+        "vi": "Tính độ rõ ràng 30",
+        "zh-TW": "透過第 30 關",
+        "es": "Nivel de claridad 30",
+        "pt-BR": "Nível 30",
+        "id": "Tingkat yang jelas 30",
+        "ja": "明確レベル30",
+        "ko": "명확한 수준 30"
       }
     },
     {
@@ -133,7 +259,22 @@
       "level": 35,
       "title": {
         "en": "Clear level 35",
-        "zh": "通过第 35 关"
+        "zh": "通过第 35 关",
+        "ar": "مستوى واضح 35",
+        "de": "Klarer Stufe 35",
+        "fil": "Ang mga level 35",
+        "fr": "Niveau clair 35",
+        "hi": "35 स्तर स्पष्ट",
+        "ms": "Tahap yang jelas 35",
+        "th": "ระดับที่ชัดเจน 35",
+        "ur-PK": "واضح سطح 35",
+        "vi": "Tính độ rõ ràng 35",
+        "zh-TW": "透過第 35 關",
+        "es": "nivel claro 35",
+        "pt-BR": "Nível 35",
+        "id": "Tingkat yang jelas 35",
+        "ja": "明確なレベル 35",
+        "ko": "명확한 수준 35"
       }
     },
     {
@@ -142,7 +283,22 @@
       "level": 40,
       "title": {
         "en": "Clear level 40",
-        "zh": "通过第 40 关"
+        "zh": "通过第 40 关",
+        "ar": "مستوى واضح 40",
+        "de": "Klarer Niveau 40",
+        "fil": "Ang mga level 40",
+        "fr": "Niveau clair 40",
+        "hi": "40 के स्तर पर",
+        "ms": "Tahap yang jelas 40",
+        "th": "ระดับที่ชัดเจน 40",
+        "ur-PK": "40 کے درجے",
+        "vi": "Tính độ rõ ràng 40",
+        "zh-TW": "透過第 40 關",
+        "es": "Nivel de claridad 40",
+        "pt-BR": "Nível 40",
+        "id": "Tingkat yang jelas 40",
+        "ja": "明確レベル40",
+        "ko": "명확한 수준 40"
       }
     },
     {
@@ -151,7 +307,22 @@
       "level": 45,
       "title": {
         "en": "Clear level 45",
-        "zh": "通过第 45 关"
+        "zh": "通过第 45 关",
+        "ar": "مستوى واضح 45",
+        "de": "Klarer Stufe 45",
+        "fil": "Mga Kalayaan 45",
+        "fr": "Niveau clair 45",
+        "hi": "45 स्तर स्पष्ट",
+        "ms": "Tahap yang jelas 45",
+        "th": "ระดับที่ชัดเจน 45",
+        "ur-PK": "واضح سطح 45",
+        "vi": "Tính độ rõ ràng 45",
+        "zh-TW": "透過第 45 關",
+        "es": "Nivel de claridad 45",
+        "pt-BR": "Nível de clareza 45",
+        "id": "Tingkat yang jelas 45",
+        "ja": "明確なレベル 45",
+        "ko": "명확한 수준 45"
       }
     },
     {
@@ -160,7 +331,22 @@
       "level": 50,
       "title": {
         "en": "Clear level 50",
-        "zh": "通过第 50 关"
+        "zh": "通过第 50 关",
+        "ar": "مستوى واضح 50",
+        "de": "Schaffe Level 50",
+        "fil": "I-clear ang level 50",
+        "fr": "Réussis le niveau 50",
+        "hi": "लेवल 50 पार करें",
+        "ms": "Tamatkan tahap 50",
+        "th": "ผ่านเลเวล 50",
+        "ur-PK": "50 کے درجے",
+        "vi": "Qua cấp 50",
+        "zh-TW": "通過第 50 關",
+        "es": "Nivel de claridad 50",
+        "pt-BR": "Nível 50",
+        "id": "Tingkat yang jelas 50",
+        "ja": "明確レベル50",
+        "ko": "명확한 수준 50"
       }
     },
     {
@@ -169,7 +355,22 @@
       "level": 55,
       "title": {
         "en": "Clear level 55",
-        "zh": "通过第 55 关"
+        "zh": "通过第 55 关",
+        "ar": "مستوى واضح 55",
+        "de": "Klarer Ebene 55",
+        "fil": "Ang mga level 55",
+        "fr": "Niveau clair 55",
+        "hi": "55 स्तर स्पष्ट",
+        "ms": "Tahap yang jelas 55",
+        "th": "ระดับที่ชัดเจน 55",
+        "ur-PK": "واضح سطح 55",
+        "vi": "Độ rõ ràng 55",
+        "zh-TW": "透過第 55 關",
+        "es": "Nivel de claridad 55",
+        "pt-BR": "Nível de transparência 55",
+        "id": "Tingkat yang jelas 55",
+        "ja": "明確なレベル 55",
+        "ko": "맑은 수준 55"
       }
     },
     {
@@ -178,7 +379,22 @@
       "level": 60,
       "title": {
         "en": "Clear level 60",
-        "zh": "通过第 60 关"
+        "zh": "通过第 60 关",
+        "ar": "مستوى واضح 60",
+        "de": "Klarer Niveau 60",
+        "fil": "Ang mga level 60",
+        "fr": "Niveau clair 60",
+        "hi": "60 के स्तर पर",
+        "ms": "Tahap yang jelas 60",
+        "th": "ระดับที่ชัดเจน 60",
+        "ur-PK": "60 کے درجے",
+        "vi": "Tính độ rõ ràng 60",
+        "zh-TW": "透過第 60 關",
+        "es": "nivel claros 60",
+        "pt-BR": "Nível de clareza 60",
+        "id": "Tingkat yang jelas 60",
+        "ja": "明確レベル60",
+        "ko": "명확한 수준 60"
       }
     },
     {
@@ -187,7 +403,22 @@
       "level": 65,
       "title": {
         "en": "Clear level 65",
-        "zh": "通过第 65 关"
+        "zh": "通过第 65 关",
+        "ar": "مستوى واضح 65",
+        "de": "Klarer Ebene 65",
+        "fil": "Ang mga level 65",
+        "fr": "Niveau clair 65",
+        "hi": "65 स्तर",
+        "ms": "Tahap yang jelas 65",
+        "th": "ระดับที่ชัดเจน 65",
+        "ur-PK": "واضح سطح 65",
+        "vi": "Tính độ rõ ràng 65",
+        "zh-TW": "透過第 65 關",
+        "es": "nivel claro 65",
+        "pt-BR": "Nível de transparência 65",
+        "id": "Tingkat yang jelas 65",
+        "ja": "明確なレベル 65",
+        "ko": "맑은 수준 65"
       }
     },
     {
@@ -196,7 +427,22 @@
       "level": 70,
       "title": {
         "en": "Clear level 70",
-        "zh": "通过第 70 关"
+        "zh": "通过第 70 关",
+        "ar": "مستوى واضح 70",
+        "de": "Klarer Stufe 70",
+        "fil": "Ang mga level 70",
+        "fr": "Niveau clair 70",
+        "hi": "70 के स्तर पर",
+        "ms": "Tahap yang jelas 70",
+        "th": "ระดับที่ชัดเจน 70",
+        "ur-PK": "70 کے درجے",
+        "vi": "Tính độ rõ ràng 70",
+        "zh-TW": "透過第 70 關",
+        "es": "Nivel de claridad 70",
+        "pt-BR": "Nível 70",
+        "id": "Tingkat yang jelas 70",
+        "ja": "明確なレベル 70",
+        "ko": "맑은 수준 70"
       }
     },
     {
@@ -205,7 +451,22 @@
       "level": 75,
       "title": {
         "en": "Clear level 75",
-        "zh": "通过第 75 关"
+        "zh": "通过第 75 关",
+        "ar": "مستوى واضح 75",
+        "de": "Klarer Ebene 75",
+        "fil": "Ang mga level 75",
+        "fr": "Niveau clair 75",
+        "hi": "75 के स्तर पर",
+        "ms": "Tahap yang jelas 75",
+        "th": "ระดับที่ชัดเจน 75",
+        "ur-PK": "75 کے درجے",
+        "vi": "Tính độ rõ ràng 75",
+        "zh-TW": "透過第 75 關",
+        "es": "nivel claro 75",
+        "pt-BR": "Nível 75",
+        "id": "Tingkat yang jelas 75",
+        "ja": "明確なレベル 75",
+        "ko": "맑은 수준 75"
       }
     },
     {
@@ -214,7 +475,22 @@
       "level": 80,
       "title": {
         "en": "Clear level 80",
-        "zh": "通过第 80 关"
+        "zh": "通过第 80 关",
+        "ar": "مستوى واضح 80",
+        "de": "Klarer Niveau 80",
+        "fil": "Ang mga level 80",
+        "fr": "Niveau clair 80",
+        "hi": "80 के स्तर पर",
+        "ms": "Tahap yang jelas 80",
+        "th": "ระดับที่ชัดเจน 80",
+        "ur-PK": "80 کے درجے",
+        "vi": "Tính độ rõ ràng 80",
+        "zh-TW": "透過第 80 關",
+        "es": "nivel claro 80",
+        "pt-BR": "Nível 80",
+        "id": "Tingkat yang jelas 80",
+        "ja": "明確なレベル 80",
+        "ko": "분명한 수준 80"
       }
     },
     {
@@ -223,7 +499,22 @@
       "level": 85,
       "title": {
         "en": "Clear level 85",
-        "zh": "通过第 85 关"
+        "zh": "通过第 85 关",
+        "ar": "مستوى واضح 85",
+        "de": "Klarer Ebene 85",
+        "fil": "Ang mga level 85",
+        "fr": "Niveau clair 85",
+        "hi": "85 के स्तर पर",
+        "ms": "Tahap yang jelas 85",
+        "th": "ระดับที่ชัดเจน 85",
+        "ur-PK": "85 کے درجے",
+        "vi": "Tính năng rõ ràng 85",
+        "zh-TW": "透過第 85 關",
+        "es": "nivel claro 85",
+        "pt-BR": "Nível 85",
+        "id": "Tingkat yang jelas 85",
+        "ja": "明確なレベル 85",
+        "ko": "분명한 수준 85"
       }
     },
     {
@@ -232,7 +523,22 @@
       "level": 90,
       "title": {
         "en": "Clear level 90",
-        "zh": "通过第 90 关"
+        "zh": "通过第 90 关",
+        "ar": "مستوى واضح 90",
+        "de": "Klarer Stufe 90",
+        "fil": "Ang mga level 90",
+        "fr": "Niveau clair 90",
+        "hi": "90 के स्तर पर",
+        "ms": "Tahap yang jelas 90",
+        "th": "ระดับที่ชัดเจน 90",
+        "ur-PK": "90 کے درجے",
+        "vi": "Tính năng rõ ràng 90",
+        "zh-TW": "透過第 90 關",
+        "es": "Nivel de claridad 90",
+        "pt-BR": "Nível 90",
+        "id": "Tingkat yang jelas 90",
+        "ja": "レベル90",
+        "ko": "맑은 수준 90"
       }
     },
     {
@@ -241,7 +547,22 @@
       "level": 95,
       "title": {
         "en": "Clear level 95",
-        "zh": "通过第 95 关"
+        "zh": "通过第 95 关",
+        "ar": "مستوى واضح 95",
+        "de": "Klarer Stufe 95",
+        "fil": "Ang mga level 95",
+        "fr": "Niveau clair 95",
+        "hi": "95 का स्तर",
+        "ms": "Tahap yang jelas 95",
+        "th": "ระดับที่ชัดเจน 95",
+        "ur-PK": "95 کے درجے",
+        "vi": "Tính năng rõ ràng 95",
+        "zh-TW": "透過第 95 關",
+        "es": "El nivel 95",
+        "pt-BR": "Nível 95",
+        "id": "Tingkat yang jelas 95",
+        "ja": "明確なレベル 95",
+        "ko": "맑은 수준 95"
       }
     },
     {
@@ -250,7 +571,22 @@
       "level": 100,
       "title": {
         "en": "Clear level 100",
-        "zh": "通过第 100 关"
+        "zh": "通过第 100 关",
+        "ar": "مستوى واضح 100",
+        "de": "Schaffe Level 100",
+        "fil": "I-clear ang level 100",
+        "fr": "Réussis le niveau 100",
+        "hi": "लेवल 100 पार करें",
+        "ms": "Tamatkan tahap 100",
+        "th": "ผ่านเลเวล 100",
+        "ur-PK": "100 سے زیادہ سطح",
+        "vi": "Qua cấp 100",
+        "zh-TW": "通過第 100 關",
+        "es": "Nivel de claridad 100",
+        "pt-BR": "Nível 100",
+        "id": "Tingkat yang jelas 100",
+        "ja": "明確レベル100",
+        "ko": "명확한 수준 100"
       }
     }
   ],
@@ -260,7 +596,22 @@
       "price": 50,
       "title": {
         "en": "Squad +1",
-        "zh": "兵力 +1"
+        "zh": "兵力 +1",
+        "ar": "الفريق +1",
+        "de": "Team 1 + 1",
+        "fil": "Mga Pangunahing +1",
+        "fr": "Équipage +1",
+        "hi": "टीम + 1",
+        "ms": "Pasukan 1 + 1",
+        "th": "ชาวสกูตเตอร์ +1",
+        "ur-PK": "1 + 1 کے ساتھ",
+        "vi": "Đội ngũ +1",
+        "zh-TW": "兵力 +1",
+        "es": "El equipo +1",
+        "pt-BR": "Equipa +1",
+        "id": "Pasukan +1",
+        "ja": "チーム +1",
+        "ko": "팀원 +1"
       }
     },
     {
@@ -268,7 +619,22 @@
       "price": 120,
       "title": {
         "en": "Squad +2",
-        "zh": "兵力 +2"
+        "zh": "兵力 +2",
+        "ar": "فريق +2",
+        "de": "Team + 2",
+        "fil": "Mga Pangunahing +2",
+        "fr": "Équipage +2",
+        "hi": "टीम + 2",
+        "ms": "Pasukan + 2",
+        "th": "สกูตเตอร์ +2",
+        "ur-PK": "2 + 2 + 2",
+        "vi": "Bảng +2",
+        "zh-TW": "兵力 +2",
+        "es": "El equipo +2",
+        "pt-BR": "Equipa +2",
+        "id": "Pasukan + 2",
+        "ja": "チーム +2",
+        "ko": "팀 +2"
       },
       "requires": "squad-1"
     },
@@ -277,7 +643,22 @@
       "price": 250,
       "title": {
         "en": "Squad +3",
-        "zh": "兵力 +3"
+        "zh": "兵力 +3",
+        "ar": "المجموعة +3",
+        "de": "Team + 3",
+        "fil": "Mga Pangunahing +3",
+        "fr": "Équipage +3",
+        "hi": "टीम +3",
+        "ms": "Pasukan +3",
+        "th": "สกูตส์ +3",
+        "ur-PK": "3 + 3 کے ساتھ",
+        "vi": "Bảng +3",
+        "zh-TW": "兵力 +3",
+        "es": "El equipo +3",
+        "pt-BR": "Equipa +3",
+        "id": "Pasukan +3",
+        "ja": "チーム +3",
+        "ko": "멤버 +3"
       },
       "requires": "squad-2"
     },
@@ -286,7 +667,22 @@
       "price": 400,
       "title": {
         "en": "Squad +4",
-        "zh": "兵力 +4"
+        "zh": "兵力 +4",
+        "ar": "المجموعة +4",
+        "de": "Team + 4",
+        "fil": "Mga Pangunahing +4",
+        "fr": "Équipage +4",
+        "hi": "टीम + 4",
+        "ms": "Pasukan +4",
+        "th": "สกูตเตอร์ +4",
+        "ur-PK": "4 +4 ٹیمیں",
+        "vi": "Đội +4",
+        "zh-TW": "兵力 +4",
+        "es": "El equipo +4",
+        "pt-BR": "Equipa +4",
+        "id": "Pasukan +4",
+        "ja": "チーム +4",
+        "ko": "멤버 +4"
       },
       "requires": "squad-3"
     },
@@ -295,7 +691,22 @@
       "price": 500,
       "title": {
         "en": "Squad +5",
-        "zh": "兵力 +5"
+        "zh": "兵力 +5",
+        "ar": "الفريق +5",
+        "de": "Team + 5",
+        "fil": "Mga Pangunahing +5",
+        "fr": "Équipage +5",
+        "hi": "टीम + 5",
+        "ms": "Kumpulan +5",
+        "th": "ช่องเรือ +5",
+        "ur-PK": "5 + 5 کے ساتھ",
+        "vi": "Bảng +5",
+        "zh-TW": "兵力 +5",
+        "es": "El equipo +5",
+        "pt-BR": "Equipa +5",
+        "id": "Pasukan +5",
+        "ja": "チーム +5",
+        "ko": "밴드 +5"
       },
       "requires": "squad-4"
     },
@@ -304,7 +715,22 @@
       "price": 600,
       "title": {
         "en": "Squad +6",
-        "zh": "兵力 +6"
+        "zh": "兵力 +6",
+        "ar": "المجموعة +6",
+        "de": "Team + 6",
+        "fil": "Mga Pangunahing +6",
+        "fr": "Équipage +6",
+        "hi": "टीम + 6",
+        "ms": "Pasukan +6",
+        "th": "สกูตเตอร์ +6",
+        "ur-PK": "6 +6 کے ساتھ",
+        "vi": "Bảng +6",
+        "zh-TW": "兵力 +6",
+        "es": "El equipo +6",
+        "pt-BR": "Equipa +6",
+        "id": "Pasukan +6",
+        "ja": "チーム +6",
+        "ko": "밴드 +6"
       },
       "requires": "squad-5"
     },
@@ -313,7 +739,22 @@
       "price": 700,
       "title": {
         "en": "Squad +7",
-        "zh": "兵力 +7"
+        "zh": "兵力 +7",
+        "ar": "المجموعة +7",
+        "de": "Die Mannschaft +7",
+        "fil": "Mga Pangunahing +7",
+        "fr": "Le groupe +7",
+        "hi": "टीम + 7",
+        "ms": "Pasukan +7",
+        "th": "สกูตเตอร์ +7",
+        "ur-PK": "کلب +7",
+        "vi": "Đội ngũ +7",
+        "zh-TW": "兵力 +7",
+        "es": "El equipo +7",
+        "pt-BR": "Equipa de 7 +",
+        "id": "Pasukan +7",
+        "ja": "チーム +7",
+        "ko": "훈련 +7"
       },
       "requires": "squad-6"
     },
@@ -322,7 +763,22 @@
       "price": 800,
       "title": {
         "en": "Squad +8",
-        "zh": "兵力 +8"
+        "zh": "兵力 +8",
+        "ar": "المجموعة +8",
+        "de": "Team + 8",
+        "fil": "Mga Pangunahing +8",
+        "fr": "Équipage +8",
+        "hi": "टीम + 8",
+        "ms": "Kumpulan +8",
+        "th": "ชาว +8",
+        "ur-PK": "+8 کے ساتھ",
+        "vi": "Đội +8",
+        "zh-TW": "兵力 +8",
+        "es": "El equipo +8",
+        "pt-BR": "Equipa +8",
+        "id": "Pasukan +8",
+        "ja": "チーム +8",
+        "ko": "멤버 +8"
       },
       "requires": "squad-7"
     },
@@ -331,7 +787,22 @@
       "price": 900,
       "title": {
         "en": "Squad +9",
-        "zh": "兵力 +9"
+        "zh": "兵力 +9",
+        "ar": "المجموعة +9",
+        "de": "Team +9",
+        "fil": "Mga Tulong +9",
+        "fr": "Équipage +9",
+        "hi": "टीम + 9",
+        "ms": "Kumpulan +9",
+        "th": "สกูตเตอร์ +9",
+        "ur-PK": "سپیڈ +9",
+        "vi": "Bảng +9",
+        "zh-TW": "兵力 +9",
+        "es": "El equipo +9",
+        "pt-BR": "Equipa +9",
+        "id": "Pasukan +9",
+        "ja": "チーム +9",
+        "ko": "멤버 +9"
       },
       "requires": "squad-8"
     },
@@ -340,7 +811,22 @@
       "price": 1000,
       "title": {
         "en": "Squad +10",
-        "zh": "兵力 +10"
+        "zh": "兵力 +10",
+        "ar": "المجموعة +10",
+        "de": "Team + 10",
+        "fil": "Mga Pangunahing +10",
+        "fr": "L’équipe +10",
+        "hi": "टीम + 10",
+        "ms": "Pasukan +10",
+        "th": "สกูตเตอร์ +10",
+        "ur-PK": "سپیڈ +10",
+        "vi": "Bảng +10",
+        "zh-TW": "兵力 +10",
+        "es": "El equipo +10",
+        "pt-BR": "Equipa +10",
+        "id": "Pasukan +10",
+        "ja": "チーム +10",
+        "ko": "멤버십 +10"
       },
       "requires": "squad-9"
     },
@@ -349,7 +835,22 @@
       "price": 50,
       "title": {
         "en": "Power +1",
-        "zh": "火力 +1"
+        "zh": "火力 +1",
+        "ar": "القوة +1",
+        "de": "Macht +1",
+        "fil": "Mga Power +1",
+        "fr": "Puissance +1",
+        "hi": "शक्ति + 1",
+        "ms": "Kuasa 1 +",
+        "th": "ความแข็งแรง +1",
+        "ur-PK": "طاقت +1",
+        "vi": "Sức mạnh +1",
+        "zh-TW": "火力 +1",
+        "es": "El poder +1",
+        "pt-BR": "Poder +1",
+        "id": "Kekuatan +1",
+        "ja": "パワー +1",
+        "ko": "권력 +1"
       }
     },
     {
@@ -357,7 +858,22 @@
       "price": 120,
       "title": {
         "en": "Power +2",
-        "zh": "火力 +2"
+        "zh": "火力 +2",
+        "ar": "قوة +2",
+        "de": "Kraft + 2",
+        "fil": "Mga Power +2",
+        "fr": "Puissance + 2",
+        "hi": "शक्ति + 2",
+        "ms": "Kuasa + 2",
+        "th": "พลังงาน +2",
+        "ur-PK": "طاقت +2",
+        "vi": "+2 năng lượng",
+        "zh-TW": "火力 +2",
+        "es": "El poder +2",
+        "pt-BR": "Poder + 2",
+        "id": "Kekuatan + 2",
+        "ja": "パワー +2",
+        "ko": "힘 + 2"
       },
       "requires": "power-1"
     },
@@ -366,7 +882,22 @@
       "price": 250,
       "title": {
         "en": "Power +3",
-        "zh": "火力 +3"
+        "zh": "火力 +3",
+        "ar": "القوة +3",
+        "de": "Kraft +3",
+        "fil": "Mga Power +3",
+        "fr": "Puissance +3",
+        "hi": "शक्ति +3",
+        "ms": "Kuasa + 3",
+        "th": "พลังงาน +3",
+        "ur-PK": "طاقت +3",
+        "vi": "+3 năng lượng",
+        "zh-TW": "火力 +3",
+        "es": "El poder +3",
+        "pt-BR": "Poder +3",
+        "id": "Kekuatan +3",
+        "ja": "パワー +3",
+        "ko": "힘 +3"
       },
       "requires": "power-2"
     },
@@ -375,7 +906,22 @@
       "price": 400,
       "title": {
         "en": "Power +4",
-        "zh": "火力 +4"
+        "zh": "火力 +4",
+        "ar": "قوة +4",
+        "de": "Kraft +4",
+        "fil": "Mga Power +4",
+        "fr": "Puissance +4",
+        "hi": "शक्ति + 4",
+        "ms": "Kuasa + 4",
+        "th": "พลังงาน +4",
+        "ur-PK": "طاقت +4",
+        "vi": "+ Công suất 4",
+        "zh-TW": "火力 +4",
+        "es": "El poder +4",
+        "pt-BR": "Poder +4",
+        "id": "Kuasa + 4",
+        "ja": "パワー +4",
+        "ko": "힘 +4"
       },
       "requires": "power-3"
     },
@@ -384,7 +930,22 @@
       "price": 500,
       "title": {
         "en": "Power +5",
-        "zh": "火力 +5"
+        "zh": "火力 +5",
+        "ar": "قوة +5",
+        "de": "Kraft + 5",
+        "fil": "Mga Power +5",
+        "fr": "Puissance +5",
+        "hi": "शक्ति + 5",
+        "ms": "Kuasa + 5",
+        "th": "พลังงาน +5",
+        "ur-PK": "طاقت +5",
+        "vi": "+ 5 năng lượng",
+        "zh-TW": "火力 +5",
+        "es": "El poder +5",
+        "pt-BR": "Poder + 5",
+        "id": "Kuasa + 5",
+        "ja": "パワー +5",
+        "ko": "힘 +5"
       },
       "requires": "power-4"
     },
@@ -393,7 +954,22 @@
       "price": 600,
       "title": {
         "en": "Power +6",
-        "zh": "火力 +6"
+        "zh": "火力 +6",
+        "ar": "قوة +6",
+        "de": "Kraft +6",
+        "fil": "Mga Power +6",
+        "fr": "Puissance +6",
+        "hi": "शक्ति + 6",
+        "ms": "Kuasa + 6",
+        "th": "พลังงาน +6",
+        "ur-PK": "طاقت +6",
+        "vi": "+6 năng lượng",
+        "zh-TW": "火力 +6",
+        "es": "El poder +6",
+        "pt-BR": "Poder +6",
+        "id": "Kuasa + 6",
+        "ja": "パワー +6",
+        "ko": "강력한 +6"
       },
       "requires": "power-5"
     },
@@ -402,7 +978,22 @@
       "price": 700,
       "title": {
         "en": "Power +7",
-        "zh": "火力 +7"
+        "zh": "火力 +7",
+        "ar": "القوة +7",
+        "de": "Kraft +7",
+        "fil": "Mga Power +7",
+        "fr": "Puissance +7",
+        "hi": "शक्ति + 7",
+        "ms": "Kuasa + 7",
+        "th": "พลังงาน +7",
+        "ur-PK": "طاقت +7",
+        "vi": "Sức mạnh +7",
+        "zh-TW": "火力 +7",
+        "es": "El poder +7",
+        "pt-BR": "Poder + 7",
+        "id": "Kekuatan +7",
+        "ja": "パワー +7",
+        "ko": "힘 + 7"
       },
       "requires": "power-6"
     },
@@ -411,7 +1002,22 @@
       "price": 800,
       "title": {
         "en": "Power +8",
-        "zh": "火力 +8"
+        "zh": "火力 +8",
+        "ar": "قوة +8",
+        "de": "Kraft + 8",
+        "fil": "Mga Power +8",
+        "fr": "Puissance +8",
+        "hi": "शक्ति + 8",
+        "ms": "Kuasa + 8",
+        "th": "พลังงาน +8",
+        "ur-PK": "طاقت +8",
+        "vi": "+ 8 lực lượng",
+        "zh-TW": "火力 +8",
+        "es": "El poder +8",
+        "pt-BR": "Poder +8",
+        "id": "Kekuatan +8",
+        "ja": "パワー +8",
+        "ko": "강력한 +8"
       },
       "requires": "power-7"
     },
@@ -420,7 +1026,22 @@
       "price": 900,
       "title": {
         "en": "Power +9",
-        "zh": "火力 +9"
+        "zh": "火力 +9",
+        "ar": "القوة +9",
+        "de": "Kraft +9",
+        "fil": "Mga Power +9",
+        "fr": "Puissance +9",
+        "hi": "शक्ति + 9",
+        "ms": "Kuasa + 9",
+        "th": "พลังงาน +9",
+        "ur-PK": "طاقت +9",
+        "vi": "+9 năng lượng",
+        "zh-TW": "火力 +9",
+        "es": "El poder +9",
+        "pt-BR": "Poder +9",
+        "id": "Kekuatan +9",
+        "ja": "パワー +9",
+        "ko": "권력 +9"
       },
       "requires": "power-8"
     },
@@ -429,7 +1050,22 @@
       "price": 1000,
       "title": {
         "en": "Power +10",
-        "zh": "火力 +10"
+        "zh": "火力 +10",
+        "ar": "قوة +10",
+        "de": "Kraft + 10",
+        "fil": "Mga Power +10",
+        "fr": "Puissance +10",
+        "hi": "शक्ति +10",
+        "ms": "Kuasa + 10",
+        "th": "พลังงาน +10",
+        "ur-PK": "طاقت +10",
+        "vi": "+ Công suất 10",
+        "zh-TW": "火力 +10",
+        "es": "El poder +10",
+        "pt-BR": "Poder +10",
+        "id": "Kekuatan +10",
+        "ja": "パワー +10",
+        "ko": "힘 + 10"
       },
       "requires": "power-9"
     },
@@ -438,7 +1074,22 @@
       "price": 50,
       "title": {
         "en": "Fire rate +1",
-        "zh": "射速 +1"
+        "zh": "射速 +1",
+        "ar": "النار +1",
+        "de": "Feuerwehr +1",
+        "fil": "Mga Tulong +1",
+        "fr": "Résultat de la flamme +1",
+        "hi": "आग की दर +1",
+        "ms": "Peringkat kebakaran + 1",
+        "th": "ความเร็วในการทําความสะอาด +1",
+        "ur-PK": "آگ کی شرح +1",
+        "vi": "Tốc độ cháy +1",
+        "zh-TW": "射速 +1",
+        "es": "Fuerra de la Tierra +1",
+        "pt-BR": "Fogo de fogo +1",
+        "id": "Kadar kebakaran +1",
+        "ja": "火の値段 +1",
+        "ko": "화재의 흐름 +1"
       }
     },
     {
@@ -446,7 +1097,22 @@
       "price": 120,
       "title": {
         "en": "Fire rate +2",
-        "zh": "射速 +2"
+        "zh": "射速 +2",
+        "ar": "النار +2",
+        "de": "Feuerwehr +2",
+        "fil": "Mga Tulong +2",
+        "fr": "Résultat de feu +2",
+        "hi": "आग की दर +2",
+        "ms": "Kadar kebakaran +2",
+        "th": "ความเร็วในการทําความสะอาด +2",
+        "ur-PK": "آگ کی شرح +2",
+        "vi": "Tốc độ cháy +2",
+        "zh-TW": "射速 +2",
+        "es": "Fuerra de los fuegos +2",
+        "pt-BR": "Fogo de fogo +2",
+        "id": "Kadar kebakaran +2",
+        "ja": "火の値段 +2",
+        "ko": "화재율 +2"
       },
       "requires": "rate-1"
     },
@@ -455,7 +1121,22 @@
       "price": 250,
       "title": {
         "en": "Fire rate +3",
-        "zh": "射速 +3"
+        "zh": "射速 +3",
+        "ar": "النار +3",
+        "de": "Feuerwehr +3",
+        "fil": "Mga Tulong +3",
+        "fr": "Résultat de feu +3",
+        "hi": "आग की दर +3",
+        "ms": "Kadar kebakaran +3",
+        "th": "ความเร็วในการไฟ +3",
+        "ur-PK": "آگ کی شرح +3",
+        "vi": "Tốc độ cháy +3",
+        "zh-TW": "射速 +3",
+        "es": "Fuerra de los fuegos +3",
+        "pt-BR": "Fogo de fogo +3",
+        "id": "Kadar kebakaran +3",
+        "ja": "火の値段 +3",
+        "ko": "화재 비율 +3"
       },
       "requires": "rate-2"
     },
@@ -464,7 +1145,22 @@
       "price": 400,
       "title": {
         "en": "Fire rate +4",
-        "zh": "射速 +4"
+        "zh": "射速 +4",
+        "ar": "النار +4",
+        "de": "Feuerwehr +4",
+        "fil": "Mga Tulong +4",
+        "fr": "Résultat de feu +4",
+        "hi": "आग की दर +4",
+        "ms": "Kadar kebakaran +4",
+        "th": "ความเร็วในการไฟ +4",
+        "ur-PK": "آگ کی شرح +4",
+        "vi": "Tốc độ cháy +4",
+        "zh-TW": "射速 +4",
+        "es": "Fuerra de los fuegos +4",
+        "pt-BR": "Fogo de fogo +4",
+        "id": "Kadar kebakaran +4",
+        "ja": "火の値段 +4",
+        "ko": "화재 비율 +4"
       },
       "requires": "rate-3"
     },
@@ -473,7 +1169,22 @@
       "price": 500,
       "title": {
         "en": "Fire rate +5",
-        "zh": "射速 +5"
+        "zh": "射速 +5",
+        "ar": "النار +5",
+        "de": "Feuerwehr +5",
+        "fil": "Mga Tulong +5",
+        "fr": "Résultat de feu +5",
+        "hi": "आग की दर +5",
+        "ms": "Kelajuan api +5",
+        "th": "ความเร็วในการไฟ +5",
+        "ur-PK": "آگ کی شرح +5",
+        "vi": "Tốc độ cháy +5",
+        "zh-TW": "射速 +5",
+        "es": "Fuerra de los fuegos +5",
+        "pt-BR": "Fogo de fogo +5",
+        "id": "Kadar kebakaran +5",
+        "ja": "火の値段 +5",
+        "ko": "화재 비율 +5"
       },
       "requires": "rate-4"
     },
@@ -482,7 +1193,22 @@
       "price": 600,
       "title": {
         "en": "Fire rate +6",
-        "zh": "射速 +6"
+        "zh": "射速 +6",
+        "ar": "النار +6",
+        "de": "Feuerwehr +6",
+        "fil": "Mga Tulong +6",
+        "fr": "Résultat de la flamme +6",
+        "hi": "आग की दर +6",
+        "ms": "Kadar kebakaran +6",
+        "th": "ความเร็วในการไฟ +6",
+        "ur-PK": "آگ کی شرح +6",
+        "vi": "Tốc độ cháy +6",
+        "zh-TW": "射速 +6",
+        "es": "Fuerra de la Tierra +6",
+        "pt-BR": "Fogo de fogo +6",
+        "id": "Kadar kebakaran +6",
+        "ja": "火の値段 +6",
+        "ko": "화재 비율 +6"
       },
       "requires": "rate-5"
     },
@@ -491,7 +1217,22 @@
       "price": 700,
       "title": {
         "en": "Fire rate +7",
-        "zh": "射速 +7"
+        "zh": "射速 +7",
+        "ar": "النار +7",
+        "de": "Feuerwehr +7",
+        "fil": "Mga Tulong ng mga Pinakamahusay na +7",
+        "fr": "Le feu de la terre +7",
+        "hi": "आग की दर +7",
+        "ms": "Kadar kebakaran +7",
+        "th": "ความเร็วของไฟ +7",
+        "ur-PK": "آگ کی شرح +7",
+        "vi": "Tốc độ cháy +7",
+        "zh-TW": "射速 +7",
+        "es": "Fuerra de la Tierra +7",
+        "pt-BR": "Fogo de fogo +7",
+        "id": "Kadar kebakaran +7",
+        "ja": "火の流れ +7",
+        "ko": "화재 비율 +7"
       },
       "requires": "rate-6"
     },
@@ -500,7 +1241,22 @@
       "price": 800,
       "title": {
         "en": "Fire rate +8",
-        "zh": "射速 +8"
+        "zh": "射速 +8",
+        "ar": "النار +8",
+        "de": "Feuerwehr +8",
+        "fil": "Mga Tulong +8",
+        "fr": "Le feu +8",
+        "hi": "आग की दर +8",
+        "ms": "Kadar kebakaran +8",
+        "th": "ความเร็วในการทําความสะอาด +8",
+        "ur-PK": "آگ کی شرح +8",
+        "vi": "Tốc độ cháy +8",
+        "zh-TW": "射速 +8",
+        "es": "Fuerra + 8",
+        "pt-BR": "Fogo de fogo +8",
+        "id": "Kadar kebakaran +8",
+        "ja": "火の流れ +8",
+        "ko": "화재 비율 +8"
       },
       "requires": "rate-7"
     },
@@ -509,7 +1265,22 @@
       "price": 900,
       "title": {
         "en": "Fire rate +9",
-        "zh": "射速 +9"
+        "zh": "射速 +9",
+        "ar": "النار +9",
+        "de": "Feuerwehr +9",
+        "fil": "Mga Tulong +9",
+        "fr": "Résultat de la flamme +9",
+        "hi": "आग की दर +9",
+        "ms": "Kadar kebakaran +9",
+        "th": "ความเร็วในการเผาไหม้ +9",
+        "ur-PK": "آگ کی شرح +9",
+        "vi": "Tốc độ cháy +9",
+        "zh-TW": "射速 +9",
+        "es": "Fuerra de los 9 +",
+        "pt-BR": "Fogo em 9",
+        "id": "Kadar kebakaran +9",
+        "ja": "火の値段 +9",
+        "ko": "화재 비율 +9"
       },
       "requires": "rate-8"
     },
@@ -518,7 +1289,22 @@
       "price": 1000,
       "title": {
         "en": "Fire rate +10",
-        "zh": "射速 +10"
+        "zh": "射速 +10",
+        "ar": "معدل النار +10",
+        "de": "Feuerwehr +10",
+        "fil": "Mga Tulong +10",
+        "fr": "Résultat de la flamme +10",
+        "hi": "आग की दर +10",
+        "ms": "Kadar kebakaran +10",
+        "th": "ความเร็วในการไฟ +10",
+        "ur-PK": "آگ کی شرح +10",
+        "vi": "Tốc độ cháy +10",
+        "zh-TW": "射速 +10",
+        "es": "Fuerra de los fuegos +10",
+        "pt-BR": "Fogo de fogo +10",
+        "id": "Kadar kebakaran +10",
+        "ja": "火の値段 +10",
+        "ko": "화재 비율 +10"
       },
       "requires": "rate-9"
     }
